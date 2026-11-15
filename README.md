@@ -73,6 +73,7 @@ Recurring AI workflows that turn live data, tools, and personal operating rules 
 | Project | Description |
 | --- | --- |
 | [Embermere RPG](https://github.com/disbitski/embermere-rpg) | Building a classic high-fantasy, tab-target RPG inspired by early EverQuest and World of Warcraft while learning Unreal Engine 5.8 in public with ChatGPT Codex, GPT-5.6 Sol, Blender MCP and Unreal MCP. |
+| [ShadowProwl](https://github.com/disbitski/ShadowProwl) | A feral druid stealth-bar addon for World of Warcraft: Forever, built with Claude Opus 5.5 and Cowork. Prowl reveals a dedicated ability bar wrapped in shadow, guarded by black-lion Watchers whose eyes glow red while stealthed. Combat-safe paging restores the normal cat bar when stealth breaks, blending practical gameplay with original character lore. |
 
 ---
 
