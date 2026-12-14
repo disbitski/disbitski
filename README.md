@@ -16,7 +16,7 @@ Today I'm focused on real-world AI workflows, agentic software development, and 
 
 - Real-world AI field notes and workflow experiments
 
-- Experiments with Grok, Codex, GPT, Claude, Cursor, Agentic workflows, MCP servers, and AI-assisted development
+- Experiments with Grok, GPT, Claude, Agentic workflows, MCP servers, and AI-assisted development
 
 - AI + blockchain integrations
 
