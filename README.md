@@ -90,6 +90,7 @@ Recurring AI workflows that turn live data, tools, and personal operating rules 
 
 | Project | Description |
 | --- | --- |
+| [Ghostbar](https://github.com/disbitski/ghostbar) | A tray utility for x64 Windows 11, built with Claude, that makes the taskbar see-through while keeping its icons, clock, and tray visible over desktop artwork. Includes opacity presets, a custom slider, one-click toggling, startup controls, and recovery after Explorer restarts. Disabling or exiting restores the normal taskbar appearance. |
 | [PDF Power](https://github.com/disbitski/pdf-power) | A lightweight, black-and-cyan PDF reader for Windows 11, with PDFium rendering for scanned magazines and the built-in Windows PDF engine as a fallback. Includes sharp high-DPI viewing, pointer-centered zoom, fullscreen reading, printing, and keyboard navigation. Browse PDFs by their covers in File Explorer, generate thumbnails for files or folders, export three-column cover sheets, and remember PDF passwords with Windows per-user encryption. Installs per user without administrator access or an extra .NET runtime. |
 | [Middle Click Blocker](https://github.com/disbitski/middle-click-blocker) | A tiny Windows 11 tray utility that blocks accidental mouse-wheel clicks to prevent unwanted autoscroll, with always-on and scrolling-only modes, quick tray toggling, and optional startup at sign-in. |
 | [claude-code-statusline](https://github.com/disbitski/claude-code-statusline) | Compact, color-coded Claude Code statusline for model, effort, context, token usage, rate limits, and CLI version |
