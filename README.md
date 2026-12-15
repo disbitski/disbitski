@@ -75,6 +75,7 @@ Recurring AI workflows that turn live data, tools, and personal operating rules 
 | [Embermere RPG](https://github.com/disbitski/embermere-rpg) | Building a classic high-fantasy, tab-target RPG inspired by early EverQuest and World of Warcraft while learning Unreal Engine 5.8 in public with ChatGPT Codex, GPT-5.6 Sol, Blender MCP and Unreal MCP. |
 | [ShadowProwl](https://github.com/disbitski/ShadowProwl) | A feral druid stealth-bar addon for World of Warcraft: Forever, built with Claude Opus 5.5 and Cowork. Prowl reveals a dedicated ability bar wrapped in shadow, guarded by black-lion Watchers whose eyes glow red while stealthed. Combat-safe paging restores the normal cat bar when stealth breaks, blending practical gameplay with original character lore. |
 | [Tradesman](https://github.com/disbitski/Tradesman) | A profession-aware bag companion for World of Warcraft: Forever. Purple and blue borders highlight materials for recipes that can still earn skill points, while gold marks items useful to your alts. Recipe tooltips show skill-up difficulty and which characters can use each reagent, with support for Baganator and Blizzard's bags. |
+| [Hunter Hawks](https://github.com/disbitski/hunter-hawks) | A World of Warcraft: Forever hunter addon, built with Claude, that places hawk icons and live countdowns at the front of your target's nameplate debuff row alongside Hunter's Mark and stings. Falls back to the player-frame timers when no target nameplate is visible, with adjustable icon size, spacing, and placement. |
 
 ---
 
